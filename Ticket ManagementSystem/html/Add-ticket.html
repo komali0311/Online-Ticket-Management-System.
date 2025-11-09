@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Add Ticket</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Add Ticket</h1>
+    <div class="actions">
+      <a class="btn" href="index.html">← Back to Dashboard</a>
+    </div>
+  </header>
+
+  <main>
+    <form id="ticketForm">
+      <label>Title
+        <input id="title" required />
+      </label>
+
+      <label>Description
+        <textarea id="description" rows="5" required></textarea>
+      </label>
+
+      <label>Priority
+        <select id="priority">
+          <option>Low</option>
+          <option selected>Medium</option>
+          <option>High</option>
+        </select>
+      </label>
+
+      <label>Status
+        <select id="status">
+          <option selected>Open</option>
+          <option>In Progress</option>
+          <option>Closed</option>
+        </select>
+      </label>
+
+      <button class="btn" type="submit">Create Ticket</button>
+    </form>
+  </main>
+
+  <script src="js/add.js"></script>
+</body>
+</html>

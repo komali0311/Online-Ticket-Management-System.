@@ -1,0 +1,56 @@
+:root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --primary:#007bff;
+  --muted:#666;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Arial;
+  background:var(--bg);
+  color:#222;
+  padding:18px;
+}
+
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:18px;
+}
+header h1{margin:0;font-size:20px}
+.actions{display:flex;gap:8px;align-items:center}
+.btn{
+  display:inline-block;
+  padding:8px 12px;
+  background:var(--primary);
+  color:#fff;
+  text-decoration:none;
+  border-radius:6px;
+  border:none;
+  cursor:pointer;
+}
+input,textarea,select{width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-top:6px}
+form{background:var(--card);padding:16px;border-radius:8px;max-width:720px;box-shadow:0 6px 18px rgba(0,0,0,0.03)}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:8px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.03)}
+th,td{padding:12px;text-align:left;border-bottom:1px solid #eee}
+thead th{background:#fafafa}
+.muted{color:var(--muted)}
+button.inline{
+  padding:6px 8px;border-radius:6px;border:none;cursor:pointer;margin-right:6px;
+}
+.btn-edit{background:#28a745;color:#fff}
+.btn-delete{background:#dc3545;color:#fff}
+.status-badge{padding:6px 8px;border-radius:6px;color:#fff;font-size:13px}
+.status-open{background:#ff5e57}
+.status-progress{background:#ffb86b;color:#222}
+.status-closed{background:#28a745}
+#noTickets{display:none;margin-top:12px}
+@media(max-width:720px){
+  header{flex-direction:column;align-items:flex-start}
+  .actions{width:100%;flex-wrap:wrap}
+  table, form{font-size:14px}
+}

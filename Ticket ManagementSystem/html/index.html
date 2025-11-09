@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Ticket Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Ticket Management System</h1>
+    <div class="actions">
+      <a class="btn" href="add-ticket.html">+ Add New Ticket</a>
+      <input id="searchInput" placeholder="Search tickets..." />
+      <select id="filterStatus">
+        <option value="all">All Statuses</option>
+        <option value="Open">Open</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Closed">Closed</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Title</th>
+          <th>Priority</th>
+          <th>Status</th>
+          <th>Created</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="ticketList">
+        <!-- tickets rendered here -->
+      </tbody>
+    </table>
+    <p id="noTickets" class="muted">No tickets found.</p>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
